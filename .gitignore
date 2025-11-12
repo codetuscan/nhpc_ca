@@ -1,0 +1,17 @@
+# Build outputs
+build/
+
+# Compiled objects and libs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Misc logs
+*.log
